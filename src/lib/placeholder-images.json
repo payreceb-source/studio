@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Warehouse with boxes",
+      "imageUrl": "https://images.unsplash.com/photo-1609143739217-01b60dad1c67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3YXJlaG91c2UlMjBib3hlc3xlbnwwfHx8fDE3Njk2NDQ4NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "warehouse boxes"
+    },
+    {
+      "id": "product-1",
+      "description": "Groceries",
+      "imageUrl": "https://images.unsplash.com/photo-1647512500250-884ff197d769?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxncm9jZXJpZXMlMjBzaGVsZnxlbnwwfHx8fDE3Njk2NDQ4NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "groceries shelf"
+    },
+    {
+      "id": "product-2",
+      "description": "Beverages",
+      "imageUrl": "https://images.unsplash.com/photo-1545666214-511dabe23fc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxiZXZlcmFnZXMlMjBjb29sZXJ8ZW58MHx8fHwxNzY5NjQ0ODUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beverages cooler"
+    },
+    {
+      "id": "product-3",
+      "description": "Snacks",
+      "imageUrl": "https://images.unsplash.com/photo-1768475011729-80f491cd1c86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzbmFja3MlMjBhaXNsZXxlbnwwfHx8fDE3Njk2NDQ4NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "snacks aisle"
+    },
+    {
+      "id": "product-4",
+      "description": "Cleaning supplies",
+      "imageUrl": "https://images.unsplash.com/photo-1649073005971-37babef31983?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjbGVhbmluZyUyMHN1cHBsaWVzfGVufDB8fHx8MTc2OTU3NzY0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cleaning supplies"
+    },
+    {
+      "id": "product-5",
+      "description": "Dairy products",
+      "imageUrl": "https://images.unsplash.com/photo-1635586506547-4dbe01d7ba5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkYWlyeSUyMHByb2R1Y3RzfGVufDB8fHx8MTc2OTU5NDIxNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dairy products"
+    }
+  ]
 }
